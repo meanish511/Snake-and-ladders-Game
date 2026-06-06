@@ -1,0 +1,6 @@
+{
+  "name": "Snakes and Ladders",
+  "description": "A beautifully crafted, fully interactive single-screen Snakes and Ladders game featuring local pass-and-play, smart AI opponents, animated token progression, and responsive visual snakes and ladders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
